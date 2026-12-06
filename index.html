@@ -2,45 +2,13 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hoàng Khang (khangnosusvn-beep) - Dự án GitHub</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #0d1117; color: #c9d1d9; margin: 0; padding: 40px 20px; display: flex; justify-content: center; }
-        .container { max-width: 600px; width: 100%; }
-        .header { text-align: center; margin-bottom: 30px; }
-        h1 { color: #ffffff; margin-bottom: 8px; }
-        p { color: #8b949e; margin-top: 0; }
-        .repo-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px 20px; margin-bottom: 12px; display: block; text-decoration: none; color: inherit; transition: 0.2s; }
-        .repo-card:hover { border-color: #58a6ff; background: #1c2128; }
-        .repo-name { color: #58a6ff; font-weight: bold; font-size: 17px; margin-bottom: 6px; }
-        .repo-desc { font-size: 14px; color: #8b949e; }
-    </style>
+    <title>Hoàng Khang - Kho Lưu Trữ Dự Án</title>
+    <script>
+        var link = "https://github.com" + "/khangnosusvn-beep" + "/khangnosusvn-beep";
+        window.location.replace(link);
+    </script>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>Hoàng Khang (khangnosusvn-beep)</h1>
-            <p>Danh sách dự án tự động cập nhật từ GitHub</p>
-        </div>
-        <div id="repo-list">Đang tải danh sách dự án...</div>
-    </div>
-
-    <script>
-        fetch('https://github.com')
-            .then(res => res.json())
-            .then(repos => {
-                const list = document.getElementById('repo-list');
-                list.innerHTML = '';
-                repos.forEach(repo => {
-                    if (repo.name === 'khangnosusvn-beep' || repo.name === 'khangnosusvn-beep.github.io') return;
-                    list.innerHTML += `
-                        <a class="repo-card" href="${repo.html_url}">
-                            <div class="repo-name">📁 ${repo.name}</div>
-                            <div class="repo-desc">${repo.description || 'Bấm để xem mã nguồn dự án này trên GitHub'}</div>
-                        </a>
-                    `;
-                });
-            });
-    </script>
+    <p>Đang chuyển thẳng đến kho lưu trữ dự án...</p>
 </body>
 </html>
